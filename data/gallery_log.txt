@@ -1,0 +1,9 @@
+FUT GALLERY LOGBOEK
+Overzichtelijke tabel - openen met Kladblok
+========================================================================================================================
+
+Datum/Tijd           Speler                 Club                         League          Prijs Type         Pts+   Set? Ontbr. Status
+------------------------------------------------------------------------------------------------------------------------
+
+2026-12-31 14:37:04  Adrián Marín           Orlando City Soccer Club     MLS               450 gekocht         604 nee         8 gesimuleerd - gesimuleerd - relist at cost
+2026-12-31 14:37:12  Test Speler            Test Club                    Test League      1000 geselecteer     200 nee         5 gesimuleerd - simulatie generiek

@@ -1,0 +1,7 @@
+customtkinter
+keyboard
+pynput
+Pillow
+pytesseract
+pyautogui
+pygetwindow
